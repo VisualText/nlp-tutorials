@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-N("thisone",3) = 1;
+N3.thisone = 1;
 
 @RULES
 _xNIL <-
@@ -19,7 +19,7 @@ _xNIL <-
 	@@
 
 @POST
-S("thisone") = 1;
+S.thisone = 1;
 single();
 
 @RULES
@@ -40,9 +40,9 @@ _two <-
 	@@
 
 @POST
-L("underscore") = "_"+N("$text",2);
-L("node") = group(1,2,L("underscore"));
-pnmakevar(L("node"),"header",1);
+L.underscore = "_"+N2.$text;
+L.node = group(1,2,L.underscore);
+pnmakevar(L.node,"header",1);
 
 @RULES
 _xNIL <-

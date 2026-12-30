@@ -8,10 +8,10 @@
 
 @DECL
 
-SomeFunction(L("attr"), L("value")) {
-	if (!L("attr") || !L("value"))
+SomeFunction(L.attr, L.value) {
+	if (!L.attr || !L.value)
 		return 0;
-	"output.txt" << L("attr") << " is " << L("value") << "\n";
+	"output.txt" << L.attr << " is " << L.value << "\n";
 	return 1;
 }
 

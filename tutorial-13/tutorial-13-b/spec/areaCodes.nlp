@@ -9,8 +9,8 @@
 @NODES _areaCodes
 
 @POST
-L("areacodes") = getconcept(G("state"),"areacodes");
-makeconcept(L("areacodes"),N("$text"));
+L.areacodes = getconcept(G.state,"areacodes");
+makeconcept(L.areacodes,N.$text);
 
 @RULES
 _xNIL <-

@@ -16,7 +16,7 @@
 <2,2> vargt("pos num",1);
 
 @POST
-AmbigTrimPOS(N(2),"noun");
+AmbigTrimPOS(N2,"noun");
 
 @RULES
 _xNIL <-
@@ -32,7 +32,7 @@ _xNIL <-
 <2,2> var("pro");
 
 @POST
-AmbigTrimPOS(N(1),"verb");
+AmbigTrimPOS(N1,"verb");
 
 @RULES
 _xNIL <-

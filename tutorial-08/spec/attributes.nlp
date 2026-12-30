@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-S("is") = N("$text",3);
+S.is = N3.$text;
 single();
 
 @RULES
@@ -20,7 +20,7 @@ _attr <-
 	@@
 
 @POST
-S("age") = N("$text",2);
+S.age = N2.$text;
 single();
 				
 @RULES
@@ -32,7 +32,7 @@ _attr <-
 	@@
 
 @POST
-S("relationship") = "married";
+S.relationship = "married";
 single();
 
 @RULES

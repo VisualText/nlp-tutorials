@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-ResolvePronoun(X("con"),N("con"));
+ResolvePronoun(X.con,N.con);
 
 @RULES
 _xNIL <-

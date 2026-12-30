@@ -9,8 +9,8 @@
 @NODES _timeZone
 
 @POST
-L("timezone") = getconcept(G("state"),"timezone");
-makeconcept(L("timezone"),N("$text"));
+L.timezone = getconcept(G.state,"timezone");
+makeconcept(L.timezone,N.$text);
 
 @RULES
 _xNIL <-

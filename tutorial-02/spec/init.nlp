@@ -8,10 +8,10 @@
 
 @CODE
 
-G("max header") = 0;
+G."max header" = 0;
 
 # Simplified since tutorials were recorded
-G("resume") = getconcept(findroot(),"resume");
-G("company") = getconcept(G("resume"),"company");
+G.resume = getconcept(findroot(),"resume");
+G.company = getconcept(G.resume,"company");
 
 @@CODE

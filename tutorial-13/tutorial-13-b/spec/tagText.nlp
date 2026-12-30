@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-N("text") = N("$treetext");
+N.text = N.$treetext;
 
 @RULES
 _xNIL <-

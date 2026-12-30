@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-	L("counties") = getconcept(G("state"),"counties");
-	addnumval(L("counties"),"number",num(N("text",1)));
+	L.counties = getconcept(G.state,"counties");
+	addnumval(L.counties,"number",num(N1.text));
 	single();
 
 @RULES

@@ -9,9 +9,9 @@
 @NODES _ROOT
 
 @POST
-L("abbrev") = getconcept(G("state"),"abbrev");
-addstrval(L("abbrev"),"letters",N("text"));
-G("abbrev") << strtolower(N("text")) << " s=state abbrev=1 state=" << QuoteIfNeeded(G("state name")) << "\n";
+L.abbrev = getconcept(G.state,"abbrev");
+addstrval(L.abbrev,"letters",N.text);
+G.abbrev << strtolower(N.text) << " s=state abbrev=1 state=" << QuoteIfNeeded(G."state name") << "\n";
 
 @RULES
 _xNIL <-

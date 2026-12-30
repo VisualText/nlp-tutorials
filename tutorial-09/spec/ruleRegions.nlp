@@ -16,7 +16,7 @@
 <1,1> var("header");
 
 @POST
-S("text") = N("$text",1);
+S.text = N1.$text;
 single();
 
 @RULES

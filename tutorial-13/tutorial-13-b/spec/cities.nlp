@@ -9,11 +9,11 @@
 @NODES _cities
 
 @POST
-	L("cities") = getconcept(G("state"),"cities");
-	L("city") = makeconcept(L("cities"),N("$text",1));
-	L("num") = strsubst(N("$text",3),",",0);
-	addnumval(L("city"),"population",num(L("num")));
-	G("cities") << strtolower(N("$text",1)) << " s=city state=" << QuoteIfNeeded(conceptname(G("state"))) << "\n";
+	L.cities = getconcept(G.state,"cities");
+	L.city = makeconcept(L.cities,N1.$text);
+	L.num = strsubst(N3.$text,",",0);
+	addnumval(L.city,"population",num(L.num));
+	G.cities << strtolower(N1.$text) << " s=city state=" << QuoteIfNeeded(conceptname(G.state)) << "\n";
 	single();
 
 @RULES

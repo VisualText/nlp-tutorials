@@ -9,8 +9,8 @@
 @NODES _ROOT
 
 @POST
-	L("capital") = getconcept(G("state"),"capital");
-	addstrval(L("capital"),"city",N("text",1));
+	L.capital = getconcept(G.state,"capital");
+	addstrval(L.capital,"city",N1.text);
 	single();
 
 @RULES

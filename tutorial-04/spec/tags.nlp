@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @POST
-S("tag") = N("$text",3);
+S.tag = N3.$text;
 single();
 
 @RULES

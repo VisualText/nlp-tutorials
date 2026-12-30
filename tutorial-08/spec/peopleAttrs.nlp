@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-AddRelationship(N("con",1),N("con",3),"married");
+AddRelationship(N1.con,N3.con,"married");
 
 @RULES
 _xNIL <-
@@ -19,7 +19,7 @@ _xNIL <-
 	@@
 
 @POST
-AddAttribute(N("con",1),N(2));
+AddAttribute(N1.con,N2);
 
 @RULES
 _xNIL <-

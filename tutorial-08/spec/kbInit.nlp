@@ -9,7 +9,7 @@
 @CODE
 
 # Simplified since tutorials were recorded
-G("person") = getconcept(findroot(),"person");
-G("sentences") = getconcept(findroot(),"sentences");
+G.person = getconcept(findroot(),"person");
+G.sentences = getconcept(findroot(),"sentences");
 
 @@CODE
