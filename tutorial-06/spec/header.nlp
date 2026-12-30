@@ -9,14 +9,14 @@
 @NODES _LINE
 
 @POST
-L("header") = N("$text",2);
-S("header") = L("header");
-X("header") = 1;
-S("count") = strlength(N("$text",1));
-if (S("count") > G("max header")) {
-	G("max header") = S("count");
+L.header = N2.$text;
+S.header = L.header;
+X.header = 1;
+S.count = strlength(N1.$text);
+if (S.count > G."max header") {
+	G."max header" = S.count;
 }
-"header.txt" << L("header") << " " << str(S("count")) << "\n";
+"header.txt" << L.header << " " << str(S.count) << "\n";
 single();
 
 @RULES

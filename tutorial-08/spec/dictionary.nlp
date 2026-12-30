@@ -9,29 +9,29 @@
 @NODES _LINE
 
 @POST
-S("gender") = "male";
-S("con") = AddPerson(X("con"),"Fred","male","noun");
+S.gender = "male";
+S.con = AddPerson(X.con,"Fred","male","noun");
 single();
 @RULES
 _name <- Fred @@
 
 @POST
-S("gender") = "female";
-S("con") = AddPerson(X("con"),"Sally","female","noun");
+S.gender = "female";
+S.con = AddPerson(X.con,"Sally","female","noun");
 single();
 @RULES
 _name <- Sally @@
 
 @POST
-S("gender") = "male";
-S("con") = AddPerson(X("con"),"he","male","pro");
+S.gender = "male";
+S.con = AddPerson(X.con,"he","male","pro");
 single();
 @RULES
 _pro <- he @@
 
 @POST
-S("gender") = "female";
-S("con") = AddPerson(X("con"),"she","female","pro");
+S.gender = "female";
+S.con = AddPerson(X.con,"she","female","pro");
 single();
 @RULES
 _pro <- she @@

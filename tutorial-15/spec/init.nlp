@@ -8,8 +8,8 @@
 
 @CODE
 
-G("dictionary") = getconcept(findroot(),"dictionary");
-SaveKB("dictionary.kbb",G("dictionary"),2);
+G.dictionary = getconcept(findroot(),"dictionary");
+SaveKB("dictionary.kbb",G.dictionary,2);
 SaveKB("root.kbb",findroot(),2);
 
 @@CODE

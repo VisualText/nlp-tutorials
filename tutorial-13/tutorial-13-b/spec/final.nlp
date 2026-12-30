@@ -8,32 +8,32 @@
 
 @CODE
 
-if (G("$islastfile") || !G("$isdirrun")) {
+if (G.$islastfile || !G.$isdirrun) {
 
     # Loop through states KB and make states dict file
-    L("state") = down(G("states"));
-    while (L("state")) {
-        G("dict") << conceptname(L("state")) << " s=state";
-        L("attr") = down(L("state"));
-        while (L("attr")) {
-            L("name") = conceptname(L("attr"));
-            if (L("name") == "abbrev") {
-                G("dict") << " abbrev=" << QuoteIfNeeded(strval(L("attr"),"letters"));
+    L.state = down(G.states);
+    while (L.state) {
+        G.dict << conceptname(L.state) << " s=state";
+        L.attr = down(L.state);
+        while (L.attr) {
+            L.name = conceptname(L.attr);
+            if (L.name == "abbrev") {
+                G.dict << " abbrev=" << QuoteIfNeeded(strval(L.attr,"letters"));
             }
-            L("attr") = next(L("attr"));
+            L.attr = next(L.attr);
         }
-        L("state") = next(L("state"));
-        G("dict") << "\n";
+        L.state = next(L.state);
+        G.dict << "\n";
     }
 
-    SaveKB(G("kbb"),G("states"),2);
+    SaveKB(G.kbb,G.states,2);
 }
 
-closefile(G("dict"));
-closefile(G("kbb"));
-closefile(G("abbrev"));
-closefile(G("cities"));
+closefile(G.dict);
+closefile(G.kbb);
+closefile(G.abbrev);
+closefile(G.cities);
 
-closefile(G("debug"));
+closefile(G.debug);
 
 @@CODE

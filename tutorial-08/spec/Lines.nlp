@@ -15,7 +15,7 @@ _BLANKLINE <-
     @@
 
 @POST
-S("con") = MakeCountCon(G("sentences"),"sentence");
+S.con = MakeCountCon(G.sentences,"sentence");
 single();
 @RULES
 _LINE <-

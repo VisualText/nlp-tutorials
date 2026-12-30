@@ -8,6 +8,6 @@
 
 @CODE
 
-DisplayKB(G("resumes"),1);
+DisplayKB(G.resumes,1);
 
 @@CODE

@@ -9,7 +9,7 @@
 @NODES _LINE
 
 @POST
-	"urls.txt" << "https://state.1keydata.com/" << N("$text",4) << "\n";
+	"urls.txt" << "https://state.1keydata.com/" << N4.$text << "\n";
 	single();
 @RULES
 _xNIL <-

@@ -10,6 +10,6 @@
 
 @CODE
 
-G("people") = 0;
+G.people = 0;
 
 @@CODE

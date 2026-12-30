@@ -9,8 +9,8 @@
 @PATH _ROOT _headerZone _Experience 
 
 @POST
-X("companies",3)++;
-makeconcept(G("company"),N("header"));
+X3.companies++;
+makeconcept(G.company,N.header);
 
 @RULES
 _xNIL <-

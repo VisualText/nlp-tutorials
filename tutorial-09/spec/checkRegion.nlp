@@ -9,7 +9,7 @@
 @NODES _ROOT
 
 @CHECK
-if (G("people"))
+if (G.people)
 	succeed();
 fail();
 
@@ -19,7 +19,7 @@ _person <-
 	@@
 
 @CHECK
-if (G("people"))
+if (G.people)
 	fail();
 succeed();
 
